@@ -1,0 +1,34 @@
+#outer{
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    background-color: #ffa511;
+}
+.inner{
+    background-color: black;
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+    display: inline-block;
+    margin: 20px;
+    position: absolute;
+
+}
+.mouth{
+    background-color: red;
+    height: 50px;
+    width: 140px;
+    border-bottom-left-radius:35px ;
+    border-bottom-right-radius: 35px;
+    position: absolute;
+    top:150px;
+    left: 60px;;
+}
+#eyes1{
+    top: 40px;
+    left:50px;
+}
+#eyes2{
+    top:40px;
+    left:130px;
+}
